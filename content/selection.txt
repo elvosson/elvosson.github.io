@@ -1,0 +1,12 @@
+# Výběr nejlepších fotek na úvodní stránce.
+# Jeden řádek = jedna fotka ve tvaru  složka-série/název-souboru
+# Pořadí řádků = pořadí na webu. Řádky začínající # se ignorují.
+
+the-lost-days/placeholder-01.jpg
+the-silence/placeholder-02.jpg
+the-return/placeholder-01.jpg
+the-life-ahead/placeholder-03.jpg
+the-lost-days/placeholder-04.jpg
+the-silence/placeholder-05.jpg
+the-life-ahead/placeholder-01.jpg
+the-return/placeholder-04.jpg

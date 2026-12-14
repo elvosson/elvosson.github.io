@@ -1,0 +1,15 @@
+{
+  "name": "elvosson",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && node serve.js",
+    "shrink": "node tools/shrink.js",
+    "placeholders": "node tools/placeholders.js"
+  },
+  "dependencies": {
+    "exif-reader": "2.0.3",
+    "sharp": "0.35.6"
+  }
+}

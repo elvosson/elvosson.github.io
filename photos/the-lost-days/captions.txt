@@ -1,0 +1,12 @@
+# Popisky k fotkám této série (nepovinné).
+# Jeden řádek = jedna fotka:
+#
+#   název-souboru.jpg: místo | myšlenka nebo popis | datum
+#
+# - Datum se bere samo z fotky (EXIF), třetí pole jen když ho chceš přepsat (2026-03 nebo 2026-03-14).
+# - Kterékoli pole můžeš vynechat:  foto.jpg: Lisbon     nebo     foto.jpg: | Jen myšlenka
+# - Místo a popis se načtou i z darktable (Title = místo, Description = popis); řádek tady má přednost.
+
+placeholder-01.jpg: Lisbon | After the last tram. | 2026-03
+placeholder-03.jpg: Prague | | 2025-11
+placeholder-04.jpg: Vienna | Nobody was waiting for the light to change. | 2026-01
