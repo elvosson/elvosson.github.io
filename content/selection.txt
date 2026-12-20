@@ -2,6 +2,7 @@
 # Jeden řádek = jedna fotka ve tvaru  složka-série/název-souboru
 # Pořadí řádků = pořadí na webu. Řádky začínající # se ignorují.
 
+the-lost-days/DSCF0018.jpg
 the-lost-days/placeholder-01.jpg
 the-silence/placeholder-02.jpg
 the-return/placeholder-01.jpg
