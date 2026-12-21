@@ -200,7 +200,7 @@ const nav = (pre, links) => `<nav class="nav"><a class="mark" href="${pre || './
 
 // úvodní stránka
 const home = page({
-  title: `${site.title} – ${site.subtitle}`,
+  title: site.subtitle ? `${site.title} – ${site.subtitle}` : site.title,
   desc: [].concat(site.intro, site.statement).filter(Boolean).join(' '),
   pre: '',
   img: hero,

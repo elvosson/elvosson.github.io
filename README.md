@@ -1,4 +1,4 @@
-# Elvosson – A Life in Frames
+# Elvosson
 
 Fotografický web projektu Nivorren. Je to jednoduchý statický web, ke kterému patří malý generátor: fotky vložíš do složek a generátor z nich vyrobí hotové stránky.
 
