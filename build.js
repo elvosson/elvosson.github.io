@@ -187,7 +187,7 @@ function page({ title, desc, pre, body, img }) {
 <body>
 ${body}
 <footer class="foot">
-  <span>© ${esc(site.title)}${site.since ? ` · since ${esc(site.since)}` : ` ${year}`}${site.camera ? ` · ${esc(site.camera)}` : ''}</span>
+  <span>© ${esc(site.title)}${site.since ? ` · since ${esc(site.since)}` : ` ${year}`}${site.camera ? ` · ${esc(site.camera).replace(/ /g, "&nbsp;")}` : ''}${site.process ? ` · ${esc(site.process).replace(/ /g, "&nbsp;")}` : ''}</span>
   ${ig ? `<a href="${ig}" rel="noopener">Instagram @${esc(site.instagram)}</a>` : ''}
 </footer>
 <script src="${pre}assets/site.js" defer></script>
