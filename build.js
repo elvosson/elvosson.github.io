@@ -228,7 +228,7 @@ ${series.map((s, i) => {
   }).join('\n')}
 </section>
 <section id="about" class="about wrap">
-  <p class="words">${[].concat(site.statement || []).map(line => `<span class="l">${line.split(/\s+/).filter(Boolean).reduce((ws, w, i, all) => (i === all.length - 1 && ws.length ? ws.push(ws.pop() + '\u00a0' + w) : ws.push(w), ws), []).map(w => `<span>${esc(w)}</span>`).join(' ')}</span>`).join(' ')}</p>
+  <p class="words">${[].concat(site.statement || []).map(line => `<span class="l">${line.split(/\s+/).filter(Boolean).map((w, i, all) => (i ? (i === all.length - 1 || all[i - 1].replace(/\W/g, '').length <= 3 ? '\u00a0' : ' ') : '') + `<span>${esc(w)}</span>`).join('')}</span>`).join(' ')}</p>
   ${site.facts?.length ? `<ul class="facts reveal">${site.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
 </section>
 </main>`,

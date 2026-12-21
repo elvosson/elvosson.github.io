@@ -143,6 +143,6 @@ section{padding-block:clamp(80px,13vh,150px)}
 .lb .c span{font-size:13px;color:var(--dim)}
 
 /* mobil: věty víc oddělené, menší písmo, fakta bez čárek */
-@media(max-width:899px){.words{font-size:clamp(28px,7.4vw,40px)}.words .l+.l{margin-top:.45em}}
+@media(max-width:899px){.words{font-size:clamp(28px,7.4vw,40px)}.words .l+.l{margin-top:.45em}.words .l{text-wrap:balance}}
 @media(max-width:600px){.facts{gap:10px 22px}.facts li:not(:last-child)::after{display:none}}
 
